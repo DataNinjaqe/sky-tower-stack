@@ -326,8 +326,8 @@ function cloud(x,y,s,a){
   ctx.ellipse(x,y,36*s,15*s,0,0,6.2832);ctx.ellipse(x-25*s,y+5*s,23*s,11*s,0,0,6.2832);
   ctx.ellipse(x+27*s,y+5*s,25*s,12*s,0,0,6.2832);ctx.ellipse(x+2*s,y-9*s,24*s,13*s,0,0,6.2832);
   ctx.fill();
-  ctx.fillStyle=`rgba(190,220,250,${a*0.5})`;
-  ctx.beginPath();ctx.ellipse(x-2*s,y+8*s,28*s,8*s,0,0,6.2832);ctx.fill();
+  ctx.fillStyle=`rgba(190,220,250,${a*0.32})`;
+  ctx.beginPath();ctx.ellipse(x-4*s,y+7*s,21*s,7*s,0,0,6.2832);ctx.fill();
 }
 function ridge(baseY,amp,seed,color,par){
   ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(0,H);
